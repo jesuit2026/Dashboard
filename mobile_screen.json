@@ -3,7 +3,7 @@
  "computed_at": 1796131096,
  "computed_iso": "2026-12-01T14:18:16",
  "universe_size": 119,
- "fx": 1.09123,
+ "fx": 1.12,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [],
@@ -450,8 +450,8 @@
     },
     "pct_from_high": -3.1,
     "isin": "US69753M1053",
-    "price": 150.55,
-    "pct": -0.066,
+    "price": 150.5,
+    "pct": -0.1,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -530,5 +530,5 @@
   "sector_2": "#2 Energy",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1796131681
+ "prices_updated_at": 1796131922
 }
