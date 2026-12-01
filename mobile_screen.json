@@ -256,8 +256,8 @@
     },
     "pct_from_high": -11.6,
     "isin": "MHY2065G1219",
-    "price": 20.38,
-    "pct": -0.098,
+    "price": 20.46,
+    "pct": 0.294,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -450,8 +450,8 @@
     },
     "pct_from_high": -3.1,
     "isin": "US69753M1053",
-    "price": 150.425,
-    "pct": -0.149,
+    "price": 150.55,
+    "pct": -0.066,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -530,5 +530,5 @@
   "sector_2": "#2 Energy",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1796131321
+ "prices_updated_at": 1796131681
 }
