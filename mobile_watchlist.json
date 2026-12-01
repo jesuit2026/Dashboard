@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "updated_at": 1796131810,
- "updated_iso": "2026-12-01T14:30:10",
+ "updated_at": 1796131835,
+ "updated_iso": "2026-12-01T14:30:35",
  "fx": 1.12,
  "watchlist": [
   {
@@ -15,7 +15,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796131805,
+   "price_ts": 1796131828,
    "insider": [
     {
      "date": "2026-09-18",
@@ -5534,7 +5534,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796131805,
+   "price_ts": 1796131829,
    "insider": [
     {
      "date": "2026-11-19",
@@ -10272,7 +10272,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796131805,
+   "price_ts": 1796131829,
    "insider": [
     {
      "date": "2026-11-17",
@@ -15831,7 +15831,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796131806,
+   "price_ts": 1796131830,
    "insider": [
     {
      "date": "2026-11-24",
@@ -21390,7 +21390,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796131806,
+   "price_ts": 1796131830,
    "insider": [],
    "earnings_history": [
     {
@@ -26900,7 +26900,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796131806,
+   "price_ts": 1796131831,
    "insider": [
     {
      "date": "2026-11-18",
@@ -32459,7 +32459,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796131807,
+   "price_ts": 1796131832,
    "insider": [
     {
      "date": "2026-11-18",
@@ -38018,7 +38018,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796131808,
+   "price_ts": 1796131833,
    "insider": [
     {
      "date": "2026-11-23",
@@ -43577,7 +43577,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796131808,
+   "price_ts": 1796131833,
    "insider": [
     {
      "date": "2026-11-25",
@@ -49136,7 +49136,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796131808,
+   "price_ts": 1796131833,
    "insider": [
     {
      "date": "2026-11-16",
@@ -53644,7 +53644,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796131809,
+   "price_ts": 1796131833,
    "insider": [],
    "earnings_history": [
     {
@@ -59154,7 +59154,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796131810,
+   "price_ts": 1796131834,
    "insider": [],
    "earnings_history": [
     {
@@ -64664,7 +64664,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796131810,
+   "price_ts": 1796131835,
    "insider": [
     {
      "date": "2026-11-25",
@@ -70197,6 +70197,209 @@
    },
    "price_at_add": 18.84,
    "price_at_add_currency": "USD"
+  },
+  {
+   "t": "ATZ.TO",
+   "dt": "2026-12-01 14:30",
+   "isin": "",
+   "name": "ATZ.TO",
+   "insider": [],
+   "earnings_history": [
+    {
+     "ts": 1791489600,
+     "date": "2026-10-08",
+     "eps_estimate": 1.05,
+     "eps_actual": 1.31,
+     "beat": true
+    },
+    {
+     "ts": 1783627200,
+     "date": "2026-07-09",
+     "eps_estimate": 0.88,
+     "eps_actual": 0.96,
+     "beat": true
+    },
+    {
+     "ts": 1778184000,
+     "date": "2026-05-07",
+     "eps_estimate": 1.03,
+     "eps_actual": 1.15,
+     "beat": true
+    },
+    {
+     "ts": 1767906000,
+     "date": "2026-01-08",
+     "eps_estimate": 0.89,
+     "eps_actual": 1.1,
+     "beat": true
+    },
+    {
+     "ts": 1760040000,
+     "date": "2025-10-09",
+     "eps_estimate": 0.39,
+     "eps_actual": 0.59,
+     "beat": true
+    },
+    {
+     "ts": 1752177600,
+     "date": "2025-07-10",
+     "eps_estimate": 0.39,
+     "eps_actual": 0.42,
+     "beat": true
+    },
+    {
+     "ts": 1746129600,
+     "date": "2025-05-01",
+     "eps_estimate": 0.7,
+     "eps_actual": 0.83,
+     "beat": true
+    },
+    {
+     "ts": 1736456400,
+     "date": "2025-01-09",
+     "eps_estimate": 0.62,
+     "eps_actual": 0.71,
+     "beat": true
+    },
+    {
+     "ts": 1728590400,
+     "date": "2024-10-10",
+     "eps_estimate": 0.15,
+     "eps_actual": 0.21,
+     "beat": true
+    },
+    {
+     "ts": 1720728000,
+     "date": "2024-07-11",
+     "eps_estimate": 0.16,
+     "eps_actual": 0.22,
+     "beat": true
+    },
+    {
+     "ts": 1714680000,
+     "date": "2024-05-02",
+     "eps_estimate": 0.32,
+     "eps_actual": 0.34,
+     "beat": true
+    },
+    {
+     "ts": 1704920400,
+     "date": "2024-01-10",
+     "eps_estimate": 0.41,
+     "eps_actual": 0.47,
+     "beat": true
+    },
+    {
+     "ts": 1695931200,
+     "date": "2023-09-28",
+     "eps_estimate": -0.04,
+     "eps_actual": 0.03,
+     "beat": true
+    },
+    {
+     "ts": 1689105600,
+     "date": "2023-07-11",
+     "eps_estimate": 0.09,
+     "eps_actual": 0.1,
+     "beat": true
+    },
+    {
+     "ts": 1683057600,
+     "date": "2023-05-02",
+     "eps_estimate": 0.36,
+     "eps_actual": 0.4,
+     "beat": true
+    },
+    {
+     "ts": 1673470800,
+     "date": "2023-01-11",
+     "eps_estimate": 0.65,
+     "eps_actual": 0.67,
+     "beat": true
+    },
+    {
+     "ts": 1665604800,
+     "date": "2022-10-12",
+     "eps_estimate": 0.34,
+     "eps_actual": 0.44,
+     "beat": true
+    },
+    {
+     "ts": 1657224000,
+     "date": "2022-07-07",
+     "eps_estimate": 0.3,
+     "eps_actual": 0.35,
+     "beat": true
+    },
+    {
+     "ts": 1651780800,
+     "date": "2022-05-05",
+     "eps_estimate": 0.24,
+     "eps_actual": 0.34,
+     "beat": true
+    },
+    {
+     "ts": 1642021200,
+     "date": "2022-01-12",
+     "eps_estimate": 0.4,
+     "eps_actual": 0.61,
+     "beat": true
+    },
+    {
+     "ts": 1634155200,
+     "date": "2021-10-13",
+     "eps_estimate": 0.21,
+     "eps_actual": 0.39,
+     "beat": true
+    },
+    {
+     "ts": 1626206400,
+     "date": "2021-07-13",
+     "eps_estimate": 0.18,
+     "eps_actual": 0.19,
+     "beat": true
+    },
+    {
+     "ts": 1620763200,
+     "date": "2021-05-11",
+     "eps_estimate": 0.05,
+     "eps_actual": 0.16,
+     "beat": true
+    },
+    {
+     "ts": 1610571600,
+     "date": "2021-01-13",
+     "eps_estimate": 0.23,
+     "eps_actual": 0.29,
+     "beat": true
+    }
+   ],
+   "next_earnings_date": "2027-01-07",
+   "next_dividend_date": null,
+   "chart_daily": [],
+   "chart_weekly": [],
+   "fundamentals": {
+    "sector": null,
+    "industry": null,
+    "marketCap": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "pegRatio": null,
+    "trailingEps": null,
+    "forwardEps": null,
+    "revenueGrowth": null,
+    "earningsGrowth": null,
+    "profitMargins": null,
+    "grossMargins": null,
+    "returnOnEquity": null,
+    "fiftyTwoWeekHigh": null,
+    "fiftyTwoWeekLow": null,
+    "targetMeanPrice": null,
+    "heldPercentInstitutions": null,
+    "shortPercentOfFloat": null,
+    "beta": null,
+    "dividendYield": null
+   }
   }
  ],
  "alerts": []
