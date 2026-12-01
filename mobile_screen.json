@@ -450,8 +450,8 @@
     },
     "pct_from_high": -3.1,
     "isin": "US69753M1053",
-    "price": 150.6,
-    "pct": -0.033,
+    "price": 150.55,
+    "pct": -0.066,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -530,5 +530,5 @@
   "sector_2": "#2 Energy",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1796132081
+ "prices_updated_at": 1796132282
 }
