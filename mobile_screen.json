@@ -89317,8 +89317,8 @@
     },
     "pct_from_high": -8.7,
     "isin": "US20825C1045",
-    "price": 129.72,
-    "pct": 0.636,
+    "price": 131.14,
+    "pct": 1.738,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -102236,5 +102236,5 @@
   "sector_3": "#3 Energy",
   "sector_4": "#4 Financial Services"
  },
- "prices_updated_at": 1796202903
+ "prices_updated_at": 1796203142
 }
