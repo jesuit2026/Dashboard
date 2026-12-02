@@ -196,7 +196,7 @@
     "pct_from_high": -12.4,
     "isin": "US74366E1029",
     "price": 137.72,
-    "pct": -2.219,
+    "pct": -2.09,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -390,7 +390,7 @@
     "pct_from_high": -8.4,
     "isin": "",
     "price": 300.71,
-    "pct": 3.729,
+    "pct": 3.754,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -456,7 +456,7 @@
     "pct_from_high": -3.1,
     "isin": "US69753M1053",
     "price": 164.645,
-    "pct": 0.326,
+    "pct": 0.418,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -520,7 +520,7 @@
     "pct_from_high": -1.7,
     "isin": "",
     "price": 272.93,
-    "pct": -1.039,
+    "pct": -1.037,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -535,5 +535,5 @@
   "sector_2": "#2 Energy",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1796187542
+ "prices_updated_at": 1796187825
 }
