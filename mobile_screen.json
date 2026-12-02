@@ -16195,8 +16195,8 @@
     },
     "pct_from_high": -2.8,
     "isin": "US69753M1053",
-    "price": 152.225,
-    "pct": 0.313,
+    "price": 152.275,
+    "pct": 0.346,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -19428,8 +19428,8 @@
     },
     "pct_from_high": -5.5,
     "isin": "US4042511000",
-    "price": 45.0,
-    "pct": 0.0,
+    "price": 45.1,
+    "pct": 0.222,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -41554,8 +41554,8 @@
     },
     "pct_from_high": -2.8,
     "isin": "US69753M1053",
-    "price": 152.225,
-    "pct": 0.313,
+    "price": 152.275,
+    "pct": 0.346,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -102236,5 +102236,5 @@
   "sector_3": "#3 Energy",
   "sector_4": "#4 Financial Services"
  },
- "prices_updated_at": 1796211719
+ "prices_updated_at": 1796212083
 }
