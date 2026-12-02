@@ -164,7 +164,7 @@
     "pct_from_high": 0.0,
     "isin": "",
     "price": 426.3,
-    "pct": -0.895,
+    "pct": -0.92,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -535,5 +535,5 @@
   "sector_2": "#2 Energy",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1796187302
+ "prices_updated_at": 1796187542
 }
