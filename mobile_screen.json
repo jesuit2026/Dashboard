@@ -3,7 +3,7 @@
  "computed_at": 1796359369,
  "computed_iso": "2026-12-04T05:42:49",
  "universe_size": 141,
- "fx": 1.08213,
+ "fx": 1.08225,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -40850,7 +40850,7 @@
     "pct_from_high": -4.6,
     "isin": "",
     "price": 270.69,
-    "pct": 0.985,
+    "pct": 0.962,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -53784,7 +53784,7 @@
     "pct_from_high": -6.4,
     "isin": "US98956A1051",
     "price": 35.55,
-    "pct": -2.134,
+    "pct": -2.039,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -66718,7 +66718,7 @@
     "pct_from_high": 0.0,
     "isin": "",
     "price": 451.11,
-    "pct": 2.73,
+    "pct": 2.78,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -69951,7 +69951,7 @@
     "pct_from_high": -11.1,
     "isin": "US74366E1029",
     "price": 146.35,
-    "pct": 2.314,
+    "pct": 2.285,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -76419,7 +76419,7 @@
     "pct_from_high": -13.1,
     "isin": "",
     "price": 72.7,
-    "pct": -2.703,
+    "pct": -2.69,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -82885,7 +82885,7 @@
     "pct_from_high": -4.3,
     "isin": "",
     "price": 312.02,
-    "pct": 2.963,
+    "pct": 2.943,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -86102,5 +86102,5 @@
   "sector_3": "#3 Biotechnology",
   "sector_4": "#4 Energy"
  },
- "prices_updated_at": 1796619776
+ "prices_updated_at": 1796620317
 }
