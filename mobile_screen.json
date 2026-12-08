@@ -6480,8 +6480,8 @@
     },
     "pct_from_high": -11.4,
     "isin": "",
-    "price": 15.85,
-    "pct": -3.881,
+    "price": 15.83,
+    "pct": -4.002,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -18984,11 +18984,11 @@
     },
     "pct_from_high": -14.6,
     "isin": "",
-    "price": 154.8513,
-    "pct": -5.212,
+    "price": 168.4,
+    "pct": -5.526,
     "currency": "USD",
     "live": false,
-    "price_source": "DE_CONV",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1746504000,
@@ -57785,8 +57785,8 @@
     },
     "pct_from_high": 0.0,
     "isin": "US75886F1075",
-    "price": 950.0,
-    "pct": -0.273,
+    "price": 946.0,
+    "pct": -0.693,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -89431,11 +89431,11 @@
     },
     "pct_from_high": -14.5,
     "isin": "",
-    "price": 225.7341,
-    "pct": -7.008,
+    "price": 245.46,
+    "pct": -8.174,
     "currency": "USD",
     "live": false,
-    "price_source": "DE_CONV",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1746504000,
@@ -92664,8 +92664,8 @@
     },
     "pct_from_high": -13.5,
     "isin": "US98956A1051",
-    "price": 30.975,
-    "pct": 0.243,
+    "price": 31.05,
+    "pct": 0.485,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -105584,5 +105584,5 @@
   "sector_4": "#4 Technology",
   "sector_5": "#5 Financial Services"
  },
- "prices_updated_at": 1796711576
+ "prices_updated_at": 1796711815
 }
