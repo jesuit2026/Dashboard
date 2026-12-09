@@ -12956,8 +12956,8 @@
     },
     "pct_from_high": -1.2,
     "isin": "US6819191064",
-    "price": 86.95,
-    "pct": -0.469,
+    "price": 86.97,
+    "pct": -0.446,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -32124,8 +32124,8 @@
     },
     "pct_from_high": -8.3,
     "isin": "MHY7388L1039",
-    "price": 7.8,
-    "pct": 0.0,
+    "price": 7.85,
+    "pct": 0.641,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -137722,5 +137722,5 @@
   "sector_4": "#4 Technology",
   "sector_5": "#5 Financial Services"
  },
- "prices_updated_at": 1796823970
+ "prices_updated_at": 1796824323
 }
