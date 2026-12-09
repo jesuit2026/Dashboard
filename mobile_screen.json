@@ -3,7 +3,7 @@
  "computed_at": 1796705195,
  "computed_iso": "2026-12-08T05:46:35",
  "universe_size": 123,
- "fx": 1.08672,
+ "fx": 1.0866,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -18984,8 +18984,8 @@
     },
     "pct_from_high": -14.6,
     "isin": "",
-    "price": 184.4,
-    "pct": 9.508,
+    "price": 184.63,
+    "pct": 9.644,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -89431,8 +89431,8 @@
     },
     "pct_from_high": -14.5,
     "isin": "",
-    "price": 254.8326,
-    "pct": 3.814,
+    "price": 257.31,
+    "pct": 4.823,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -105584,5 +105584,5 @@
   "sector_4": "#4 Technology",
   "sector_5": "#5 Financial Services"
  },
- "prices_updated_at": 1796792877
+ "prices_updated_at": 1796793238
 }
