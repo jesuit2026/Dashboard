@@ -9723,8 +9723,8 @@
     },
     "pct_from_high": -0.7,
     "isin": "",
-    "price": 62.91,
-    "pct": 1.239,
+    "price": 63.005,
+    "pct": 1.392,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -80200,8 +80200,8 @@
     },
     "pct_from_high": -0.7,
     "isin": "",
-    "price": 62.91,
-    "pct": 1.239,
+    "price": 63.005,
+    "pct": 1.392,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -137722,5 +137722,5 @@
   "sector_4": "#4 Technology",
   "sector_5": "#5 Financial Services"
  },
- "prices_updated_at": 1796795578
+ "prices_updated_at": 1796795938
 }
