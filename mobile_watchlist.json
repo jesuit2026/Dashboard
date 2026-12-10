@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "updated_at": 1796892671,
- "updated_iso": "2026-12-10T09:51:11",
+ "updated_at": 1796904595,
+ "updated_iso": "2026-12-10T13:09:55",
  "fx": 1.12,
  "watchlist": [
   {
@@ -10,12 +10,12 @@
    "isin": "",
    "name": "American Superconductor Corp /De/",
    "price": 25.425,
-   "price_prev": 24.475,
-   "pct": 3.882,
+   "price_prev": 24.47,
+   "pct": 3.903,
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796892626,
+   "price_ts": 1796904590,
    "insider": [
     {
      "date": "2026-09-18",
@@ -5528,13 +5528,13 @@
    "dt": "2026-05-21 18:53",
    "isin": "US0420682058",
    "name": "Arm Holdings Plc /Uk",
-   "price": 144.2,
+   "price": 146.0,
    "price_prev": 148.0,
-   "pct": -2.568,
+   "pct": -1.351,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796892626,
+   "price_ts": 1796904591,
    "insider": [
     {
      "date": "2026-11-19",
@@ -10274,13 +10274,13 @@
    "dt": "2026-05-21 19:10",
    "isin": "US86800U3023",
    "name": "Super Micro Computer, Inc.",
-   "price": 21.5,
+   "price": 21.66,
    "price_prev": 21.92,
-   "pct": -1.916,
+   "pct": -1.186,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796892626,
+   "price_ts": 1796904591,
    "insider": [
     {
      "date": "2026-11-17",
@@ -15839,7 +15839,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796892628,
+   "price_ts": 1796904591,
    "insider": [
     {
      "date": "2026-12-01",
@@ -21392,63 +21392,14 @@
    "dt": "2026-10-13 18:40",
    "isin": "CA8672241079",
    "name": "Suncor Energy Inc",
-   "price": 63.325,
+   "price": 64.08,
    "price_prev": 63.62,
-   "pct": -0.464,
+   "pct": 0.723,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796892628,
-   "insider": [
-    {
-     "date": "2026-11-27",
-     "name": "Suncor Energy, Inc.",
-     "type": "BUY",
-     "shares": 402916,
-     "value": 26321696.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-11-27",
-     "name": "Suncor Energy, Inc.",
-     "type": "OTHER",
-     "shares": 402916,
-     "value": 0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-26",
-     "name": "Suncor Energy, Inc.",
-     "type": "BUY",
-     "shares": 400512,
-     "value": 26322449.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-11-26",
-     "name": "Suncor Energy, Inc.",
-     "type": "OTHER",
-     "shares": 400512,
-     "value": 0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-25",
-     "name": "Suncor Energy, Inc.",
-     "type": "BUY",
-     "shares": 409191,
-     "value": 26257786.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-11-25",
-     "name": "Suncor Energy, Inc.",
-     "type": "OTHER",
-     "shares": 409191,
-     "value": 0,
-     "signal_strength": "normal"
-    }
-   ],
+   "price_ts": 1796904591,
+   "insider": [],
    "earnings_history": [
     {
      "ts": 1793743200,
@@ -26951,13 +26902,13 @@
    "dt": "2026-10-15 18:43",
    "isin": "US40637H1095",
    "name": "Halozyme Therapeutics, Inc.",
-   "price": 93.3,
+   "price": 93.76,
    "price_prev": 93.64,
-   "pct": -0.363,
+   "pct": 0.128,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796892628,
+   "price_ts": 1796904591,
    "insider": [
     {
      "date": "2026-12-03",
@@ -32516,7 +32467,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796892629,
+   "price_ts": 1796904592,
    "insider": [
     {
      "date": "2026-11-18",
@@ -38070,12 +38021,12 @@
    "isin": "US0226711010",
    "name": "Amalgamated Financial Corp.",
    "price": 44.45,
-   "price_prev": 45.03,
-   "pct": -1.288,
+   "price_prev": 44.99,
+   "pct": -1.2,
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796892630,
+   "price_ts": 1796904593,
    "insider": [
     {
      "date": "2026-11-27",
@@ -43628,13 +43579,13 @@
    "dt": "2026-10-27 18:59",
    "isin": "US0404132054",
    "name": "Arista Networks, Inc.",
-   "price": 176.32,
+   "price": 176.88,
    "price_prev": 179.04,
-   "pct": -1.519,
+   "pct": -1.206,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796892630,
+   "price_ts": 1796904593,
    "insider": [
     {
      "date": "2026-12-03",
@@ -49187,13 +49138,13 @@
    "dt": "2026-10-27 18:59",
    "isin": "US04626A1034",
    "name": "Astera Labs, Inc.",
-   "price": 170.5,
+   "price": 174.5,
    "price_prev": 176.5,
-   "pct": -3.399,
+   "pct": -1.133,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1796892630,
+   "price_ts": 1796904593,
    "insider": [
     {
      "date": "2026-12-02",
@@ -53709,7 +53660,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796892631,
+   "price_ts": 1796904594,
    "insider": [],
    "earnings_history": [
     {
@@ -59219,7 +59170,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1796892632,
+   "price_ts": 1796904594,
    "insider": [
     {
      "date": "2026-12-07",
@@ -64759,63 +64710,7 @@
    "p0": 106.2164,
    "isin": "",
    "name": "ATZ.TO",
-   "price": 99.1352,
-   "price_prev": 98.4601,
-   "pct": 0.686,
-   "currency": "EUR",
-   "live": true,
-   "price_source": "TG",
-   "price_ts": 1796892632,
-   "insider": [
-    {
-     "date": "2026-11-30",
-     "name": "Aritzia Inc.",
-     "type": "OTHER",
-     "shares": 31200,
-     "value": 0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-27",
-     "name": "Morgan (Philippa)",
-     "type": "OTHER",
-     "shares": 1500,
-     "value": 0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-27",
-     "name": "Morgan (Philippa)",
-     "type": "SELL",
-     "shares": 1500,
-     "value": 159706.0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-27",
-     "name": "Wong (Jennifer)",
-     "type": "SELL",
-     "shares": 6900,
-     "value": 743171.0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-26",
-     "name": "Morgan (Philippa)",
-     "type": "OTHER",
-     "shares": 1500,
-     "value": 0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-26",
-     "name": "Morgan (Philippa)",
-     "type": "SELL",
-     "shares": 1500,
-     "value": 158053.0,
-     "signal_strength": "normal"
-    }
-   ],
+   "insider": [],
    "earnings_history": [
     {
      "ts": 1791489600,
@@ -70312,6 +70207,126 @@
    },
    "price_at_add": 163.5,
    "price_at_add_currency": "USD"
+  },
+  {
+   "t": "ECO",
+   "dt": "2026-12-10 13:09",
+   "p0": 87.0463,
+   "isin": "MHY641771016",
+   "name": "Okeanis Eco Tankers Corp.",
+   "price": 80.1,
+   "price_prev": 79.1,
+   "pct": 1.264,
+   "currency": "EUR",
+   "live": true,
+   "price_source": "TG",
+   "price_ts": 1796904595,
+   "insider": [],
+   "earnings_history": [
+    {
+     "ts": 1794430800,
+     "date": "2026-11-11",
+     "eps_estimate": 3.69,
+     "eps_actual": 7.67,
+     "beat": true
+    },
+    {
+     "ts": 1785884400,
+     "date": "2026-08-04",
+     "eps_estimate": 4.41,
+     "eps_actual": 5.91,
+     "beat": true
+    },
+    {
+     "ts": 1778702400,
+     "date": "2026-05-13",
+     "eps_estimate": 1.74,
+     "eps_actual": 2.33,
+     "beat": true
+    },
+    {
+     "ts": 1771448400,
+     "date": "2026-02-18",
+     "eps_estimate": 1.3,
+     "eps_actual": 1.78,
+     "beat": true
+    },
+    {
+     "ts": 1762981200,
+     "date": "2025-11-12",
+     "eps_estimate": 0.36,
+     "eps_actual": 0.77,
+     "beat": true
+    },
+    {
+     "ts": 1755028800,
+     "date": "2025-08-12",
+     "eps_estimate": 0.46,
+     "eps_actual": 0.83,
+     "beat": true
+    },
+    {
+     "ts": 1747252800,
+     "date": "2025-05-14",
+     "eps_estimate": 0.24,
+     "eps_actual": 0.39,
+     "beat": true
+    },
+    {
+     "ts": 1739998800,
+     "date": "2025-02-19",
+     "eps_estimate": 0.22,
+     "eps_actual": 0.41,
+     "beat": true
+    },
+    {
+     "ts": 1731060000,
+     "date": "2024-11-08",
+     "eps_estimate": 0.09,
+     "eps_actual": 0.45,
+     "beat": true
+    },
+    {
+     "ts": 1723186800,
+     "date": "2024-08-09",
+     "eps_estimate": 0.9,
+     "eps_actual": 1.23,
+     "beat": true
+    },
+    {
+     "ts": 1715842800,
+     "date": "2024-05-16",
+     "eps_estimate": 1.1,
+     "eps_actual": 1.23,
+     "beat": true
+    }
+   ],
+   "next_earnings_date": "2027-02-17",
+   "next_dividend_date": null,
+   "chart_daily": [],
+   "chart_weekly": [],
+   "fundamentals": {
+    "sector": "Industrials",
+    "industry": "Marine Shipping",
+    "marketCap": 3167302656,
+    "trailingPE": 4.570141,
+    "forwardPE": 6.4688997,
+    "pegRatio": 0.02,
+    "trailingEps": 17.75,
+    "forwardEps": 12.54,
+    "revenueGrowth": 4.535,
+    "earningsGrowth": 9.271,
+    "profitMargins": 0.60648996,
+    "grossMargins": 0.69933,
+    "returnOnEquity": 0.96677,
+    "fiftyTwoWeekHigh": null,
+    "fiftyTwoWeekLow": null,
+    "targetMeanPrice": null,
+    "heldPercentInstitutions": null,
+    "shortPercentOfFloat": null,
+    "beta": null,
+    "dividendYield": null
+   }
   }
  ],
  "alerts": []
