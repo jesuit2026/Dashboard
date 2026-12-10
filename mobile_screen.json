@@ -223,7 +223,7 @@
     "pct_from_high": -11.5,
     "isin": "",
     "price": 15.82,
-    "pct": 7.0,
+    "pct": 6.964,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -256,8 +256,8 @@
     },
     "pct_from_high": -9.3,
     "isin": "US24661P8077",
-    "price": 18.615,
-    "pct": -0.667,
+    "price": 18.6225,
+    "pct": -0.627,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -1001,8 +1001,8 @@
     },
     "pct_from_high": -1.4,
     "isin": "US69753M1053",
-    "price": 156.4,
-    "pct": -0.604,
+    "price": 156.45,
+    "pct": -0.572,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -1131,8 +1131,8 @@
     },
     "pct_from_high": 0.0,
     "isin": "US7332451043",
-    "price": 21.955,
-    "pct": 0.068,
+    "price": 21.965,
+    "pct": 0.114,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -1343,5 +1343,5 @@
   "sector_4": "#4 Technology",
   "sector_5": "#5 Media"
  },
- "prices_updated_at": 1796904805
+ "prices_updated_at": 1796905258
 }
