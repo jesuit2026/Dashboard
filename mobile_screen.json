@@ -3,7 +3,7 @@
  "computed_at": 1796964314,
  "computed_iso": "2026-12-11T05:45:14",
  "universe_size": 124,
- "fx": 1.07759,
+ "fx": 1.07782,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -67524,7 +67524,7 @@
     "pct_from_high": -9.5,
     "isin": "GB00BZ3CNK81",
     "price": 37.73,
-    "pct": 0.506,
+    "pct": 0.426,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -70757,7 +70757,7 @@
     "pct_from_high": -12.8,
     "isin": "MHY2106R1100",
     "price": 50.9,
-    "pct": -0.915,
+    "pct": -1.069,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -112369,5 +112369,5 @@
   "sector_4": "#4 Media",
   "sector_5": "#5 Insurance"
  },
- "prices_updated_at": 1796965168
+ "prices_updated_at": 1796965799
 }
