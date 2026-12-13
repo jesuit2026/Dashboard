@@ -51357,7 +51357,7 @@
     "pct_from_high": -3.8,
     "isin": "",
     "price": 445.94,
-    "pct": 1.309,
+    "pct": 1.398,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -112369,5 +112369,5 @@
   "sector_4": "#4 Media",
   "sector_5": "#5 Insurance"
  },
- "prices_updated_at": 1797159426
+ "prices_updated_at": 1797159723
 }
