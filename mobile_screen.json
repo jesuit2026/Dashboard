@@ -6497,7 +6497,7 @@
     "pct_from_high": -7.3,
     "isin": "",
     "price": 42.63,
-    "pct": -0.745,
+    "pct": -1.182,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -25895,7 +25895,7 @@
     "pct_from_high": -13.0,
     "isin": "",
     "price": 16.16,
-    "pct": 3.956,
+    "pct": 3.99,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -73990,7 +73990,7 @@
     "pct_from_high": -6.6,
     "isin": "",
     "price": 18.51,
-    "pct": -3.418,
+    "pct": -3.443,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -112369,5 +112369,5 @@
   "sector_4": "#4 Media",
   "sector_5": "#5 Insurance"
  },
- "prices_updated_at": 1797157883
+ "prices_updated_at": 1797158524
 }
