@@ -6496,8 +6496,8 @@
     },
     "pct_from_high": -9.6,
     "isin": "",
-    "price": 16.78,
-    "pct": 3.837,
+    "price": 16.75,
+    "pct": 3.651,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -25898,8 +25898,8 @@
     },
     "pct_from_high": -4.4,
     "isin": "",
-    "price": 96.94,
-    "pct": -0.666,
+    "price": 96.63,
+    "pct": -0.984,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -54983,5 +54983,5 @@
   "sector_1": "#1 Biotechnology",
   "sector_2": "#2 Technology"
  },
- "prices_updated_at": 1797283198
+ "prices_updated_at": 1797283556
 }
