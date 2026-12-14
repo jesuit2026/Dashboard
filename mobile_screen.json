@@ -3266,7 +3266,7 @@
     "price": 35.3,
     "pct": 0.17,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -9732,7 +9732,7 @@
     "price": 75.0,
     "pct": 0.604,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -35600,8 +35600,8 @@
     },
     "pct_from_high": -2.6,
     "isin": "",
-    "price": 444.08,
-    "pct": -0.386,
+    "price": 443.76,
+    "pct": -0.458,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -48534,11 +48534,11 @@
     },
     "pct_from_high": -11.8,
     "isin": "US98956A1051",
-    "price": 31.2,
-    "pct": -1.732,
-    "currency": "EUR",
-    "live": true,
-    "price_source": "TG",
+    "price": 33.3,
+    "pct": -2.632,
+    "currency": "USD",
+    "live": false,
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -51767,11 +51767,11 @@
     },
     "pct_from_high": -10.9,
     "isin": "CA82509L1076",
-    "price": 153.16,
-    "pct": 2.462,
-    "currency": "EUR",
-    "live": true,
-    "price_source": "TG",
+    "price": 152.8659,
+    "pct": 1.56,
+    "currency": "USD",
+    "live": false,
+    "price_source": "DE_CONV",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -54983,5 +54983,5 @@
   "sector_1": "#1 Biotechnology",
   "sector_2": "#2 Technology"
  },
- "prices_updated_at": 1797284397
+ "prices_updated_at": 1797287403
 }
