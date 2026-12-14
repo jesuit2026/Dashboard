@@ -3,7 +3,7 @@
  "computed_at": 1797160769,
  "computed_iso": "2026-12-13T12:19:29",
  "universe_size": 104,
- "fx": 1.07434,
+ "fx": 1.07469,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -12964,11 +12964,11 @@
     },
     "pct_from_high": -3.9,
     "isin": "US3021301094",
-    "price": 189.25,
-    "pct": 1.42,
-    "currency": "EUR",
-    "live": true,
-    "price_source": "TG",
+    "price": 199.43,
+    "pct": -0.89,
+    "currency": "USD",
+    "live": false,
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -19432,11 +19432,11 @@
     },
     "pct_from_high": -8.0,
     "isin": "US24661P8077",
-    "price": 19.395,
-    "pct": 1.121,
-    "currency": "EUR",
-    "live": true,
-    "price_source": "TG",
+    "price": 20.405,
+    "pct": -1.425,
+    "currency": "USD",
+    "live": false,
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -22665,11 +22665,11 @@
     },
     "pct_from_high": -10.7,
     "isin": "US14167L1035",
-    "price": 77.0,
-    "pct": 1.987,
-    "currency": "EUR",
-    "live": true,
-    "price_source": "TG",
+    "price": 82.88,
+    "pct": 2.107,
+    "currency": "USD",
+    "live": false,
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -29134,11 +29134,11 @@
     },
     "pct_from_high": -10.7,
     "isin": "US14167L1035",
-    "price": 77.0,
-    "pct": 1.987,
-    "currency": "EUR",
-    "live": true,
-    "price_source": "TG",
+    "price": 82.88,
+    "pct": 2.107,
+    "currency": "USD",
+    "live": false,
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -35600,8 +35600,8 @@
     },
     "pct_from_high": -2.6,
     "isin": "",
-    "price": 443.76,
-    "pct": -0.458,
+    "price": 444.08,
+    "pct": -0.386,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -42069,7 +42069,7 @@
     "price": 1058.5,
     "pct": -2.217,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -54983,5 +54983,5 @@
   "sector_1": "#1 Biotechnology",
   "sector_2": "#2 Technology"
  },
- "prices_updated_at": 1797287403
+ "prices_updated_at": 1797287816
 }
