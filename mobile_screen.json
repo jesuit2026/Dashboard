@@ -6496,8 +6496,8 @@
     },
     "pct_from_high": -9.6,
     "isin": "",
-    "price": 16.78,
-    "pct": 3.837,
+    "price": 16.69,
+    "pct": 3.28,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -19432,8 +19432,8 @@
     },
     "pct_from_high": -8.0,
     "isin": "US24661P8077",
-    "price": 20.405,
-    "pct": -1.425,
+    "price": 20.4,
+    "pct": -1.449,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -25898,8 +25898,8 @@
     },
     "pct_from_high": -4.4,
     "isin": "",
-    "price": 96.94,
-    "pct": -0.666,
+    "price": 96.63,
+    "pct": -0.984,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -51767,11 +51767,11 @@
     },
     "pct_from_high": -10.9,
     "isin": "CA82509L1076",
-    "price": 152.8659,
-    "pct": 1.56,
+    "price": 164.14,
+    "pct": 1.773,
     "currency": "USD",
     "live": false,
-    "price_source": "DE_CONV",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -54983,5 +54983,5 @@
   "sector_1": "#1 Biotechnology",
   "sector_2": "#2 Technology"
  },
- "prices_updated_at": 1797288057
+ "prices_updated_at": 1797291956
 }
