@@ -3,7 +3,7 @@
  "computed_at": 1797160769,
  "computed_iso": "2026-12-13T12:19:29",
  "universe_size": 104,
- "fx": 1.07887,
+ "fx": 1.07898,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -30,11 +30,11 @@
     },
     "pct_from_high": -2.6,
     "isin": "US75886F1075",
-    "price": 965.0,
-    "pct": -0.155,
-    "currency": "EUR",
+    "price": 1040.72,
+    "pct": 0.494,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -3263,11 +3263,11 @@
     },
     "pct_from_high": -7.0,
     "isin": "US0021211018",
-    "price": 34.02,
-    "pct": -1.619,
-    "currency": "EUR",
+    "price": 37.99,
+    "pct": 2.898,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -12964,11 +12964,11 @@
     },
     "pct_from_high": -3.9,
     "isin": "US3021301094",
-    "price": 187.8,
-    "pct": 0.294,
-    "currency": "EUR",
+    "price": 201.205,
+    "pct": 0.307,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -19432,11 +19432,11 @@
     },
     "pct_from_high": -8.0,
     "isin": "US24661P8077",
-    "price": 18.59,
-    "pct": -0.8,
-    "currency": "EUR",
+    "price": 20.705,
+    "pct": 5.962,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -22665,11 +22665,11 @@
     },
     "pct_from_high": -10.7,
     "isin": "US14167L1035",
-    "price": 73.5,
-    "pct": -5.769,
-    "currency": "EUR",
+    "price": 81.14,
+    "pct": 2.8,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -29134,11 +29134,11 @@
     },
     "pct_from_high": -10.7,
     "isin": "US14167L1035",
-    "price": 73.5,
-    "pct": -5.769,
-    "currency": "EUR",
+    "price": 81.14,
+    "pct": 2.8,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -38833,11 +38833,11 @@
     },
     "pct_from_high": -2.6,
     "isin": "US75886F1075",
-    "price": 965.0,
-    "pct": -0.155,
-    "currency": "EUR",
+    "price": 1040.72,
+    "pct": 0.494,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -48534,11 +48534,11 @@
     },
     "pct_from_high": -11.8,
     "isin": "US98956A1051",
-    "price": 31.8,
-    "pct": -0.625,
-    "currency": "EUR",
+    "price": 34.215,
+    "pct": 0.367,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747022400,
@@ -54983,5 +54983,5 @@
   "sector_1": "#1 Biotechnology",
   "sector_2": "#2 Technology"
  },
- "prices_updated_at": 1797224637
+ "prices_updated_at": 1797224996
 }
