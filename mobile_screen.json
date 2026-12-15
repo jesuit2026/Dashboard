@@ -3,7 +3,7 @@
  "computed_at": 1797160769,
  "computed_iso": "2026-12-13T12:19:29",
  "universe_size": 104,
- "fx": 1.07423,
+ "fx": 1.07411,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -6496,8 +6496,8 @@
     },
     "pct_from_high": -9.6,
     "isin": "",
-    "price": 16.69,
-    "pct": 3.28,
+    "price": 16.78,
+    "pct": 3.837,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -19432,8 +19432,8 @@
     },
     "pct_from_high": -8.0,
     "isin": "US24661P8077",
-    "price": 20.4,
-    "pct": -1.449,
+    "price": 20.405,
+    "pct": -1.425,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -25898,8 +25898,8 @@
     },
     "pct_from_high": -4.4,
     "isin": "",
-    "price": 96.63,
-    "pct": -0.984,
+    "price": 96.94,
+    "pct": -0.666,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -54983,5 +54983,5 @@
   "sector_1": "#1 Biotechnology",
   "sector_2": "#2 Technology"
  },
- "prices_updated_at": 1797300957
+ "prices_updated_at": 1797301317
 }
