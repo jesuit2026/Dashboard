@@ -3,7 +3,7 @@
  "computed_at": 1797310173,
  "computed_iso": "2026-12-15T05:49:33",
  "universe_size": 95,
- "fx": 1.07689,
+ "fx": 1.07666,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -67340,11 +67340,11 @@
     },
     "pct_from_high": -9.3,
     "isin": "CA82509L1076",
-    "price": 156.4877,
-    "pct": 1.691,
-    "currency": "USD",
-    "live": false,
-    "price_source": "DE_CONV",
+    "price": 157.06,
+    "pct": 2.761,
+    "currency": "EUR",
+    "live": true,
+    "price_source": "TG",
     "chart_daily": [
      {
       "t": 1747108800,
@@ -79666,5 +79666,5 @@
   "sector_2": "#2 Technology",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1797370556
+ "prices_updated_at": 1797370798
 }
