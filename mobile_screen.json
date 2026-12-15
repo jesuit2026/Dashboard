@@ -33,7 +33,7 @@
     "price": 21.57,
     "pct": 0.046,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -28540,7 +28540,7 @@
     "price": 177.0,
     "pct": 0.522,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -54409,7 +54409,7 @@
     "price": 1051.5,
     "pct": -0.661,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -60877,7 +60877,7 @@
     "price": 21.57,
     "pct": 0.046,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -70578,7 +70578,7 @@
     "price": 153.675,
     "pct": -1.142,
     "currency": "EUR",
-    "live": true,
+    "live": false,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -79666,5 +79666,5 @@
   "sector_2": "#2 Technology",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1797371156
+ "prices_updated_at": 1797374998
 }
