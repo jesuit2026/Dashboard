@@ -3,7 +3,7 @@
  "computed_at": 1797310173,
  "computed_iso": "2026-12-15T05:49:33",
  "universe_size": 95,
- "fx": 1.07388,
+ "fx": 1.07411,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -9337,8 +9337,8 @@
     },
     "pct_from_high": -9.4,
     "isin": "US24661P8077",
-    "price": 19.0575,
-    "pct": 0.382,
+    "price": 19.0725,
+    "pct": 0.461,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -25304,8 +25304,8 @@
     },
     "pct_from_high": -4.8,
     "isin": "US3021301094",
-    "price": 186.85,
-    "pct": 0.673,
+    "price": 187.025,
+    "pct": 0.768,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -54406,8 +54406,8 @@
     },
     "pct_from_high": -3.5,
     "isin": "",
-    "price": 1065.0,
-    "pct": 0.614,
+    "price": 1064.5,
+    "pct": 0.567,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -67340,11 +67340,11 @@
     },
     "pct_from_high": -9.3,
     "isin": "CA82509L1076",
-    "price": 152.9314,
-    "pct": -0.492,
-    "currency": "USD",
-    "live": false,
-    "price_source": "DE_CONV",
+    "price": 154.8,
+    "pct": 1.282,
+    "currency": "EUR",
+    "live": true,
+    "price_source": "TG",
     "chart_daily": [
      {
       "t": 1747108800,
@@ -70575,8 +70575,8 @@
     },
     "pct_from_high": -3.9,
     "isin": "US69753M1053",
-    "price": 155.95,
-    "pct": 0.322,
+    "price": 156.075,
+    "pct": 0.402,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -79666,5 +79666,5 @@
   "sector_2": "#2 Technology",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1797344164
+ "prices_updated_at": 1797344464
 }
