@@ -3,7 +3,7 @@
  "computed_at": 1797160769,
  "computed_iso": "2026-12-13T12:19:29",
  "universe_size": 104,
- "fx": 1.07423,
+ "fx": 1.07434,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -54983,5 +54983,5 @@
   "sector_1": "#1 Biotechnology",
   "sector_2": "#2 Technology"
  },
- "prices_updated_at": 1797301558
+ "prices_updated_at": 1797305457
 }
