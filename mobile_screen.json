@@ -3,7 +3,7 @@
  "computed_at": 1797397036,
  "computed_iso": "2026-12-16T05:57:16",
  "universe_size": 86,
- "fx": 1.074,
+ "fx": 1.07411,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -3263,8 +3263,8 @@
     },
     "pct_from_high": -5.7,
     "isin": "US7332451043",
-    "price": 21.31,
-    "pct": 0.614,
+    "price": 21.305,
+    "pct": 0.59,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -18856,8 +18856,8 @@
     },
     "pct_from_high": -6.9,
     "isin": "US24661P8077",
-    "price": 19.585,
-    "pct": 0.642,
+    "price": 19.58,
+    "pct": 0.617,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -44725,8 +44725,8 @@
     },
     "pct_from_high": -5.7,
     "isin": "US7332451043",
-    "price": 21.31,
-    "pct": 0.614,
+    "price": 21.305,
+    "pct": 0.59,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -63533,5 +63533,5 @@
   "sector_2": "#2 Technology",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1797403978
+ "prices_updated_at": 1797404222
 }
