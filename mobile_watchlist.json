@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "updated_at": 1797426881,
- "updated_iso": "2026-12-16T14:14:41",
+ "updated_at": 1797426883,
+ "updated_iso": "2026-12-16T14:14:43",
  "fx": 1.12,
  "watchlist": [
   {
@@ -15,7 +15,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426874,
+   "price_ts": 1797426877,
    "insider": [
     {
      "date": "2026-09-18",
@@ -234,7 +234,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426874,
+   "price_ts": 1797426877,
    "insider": [
     {
      "date": "2026-11-19",
@@ -416,7 +416,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426874,
+   "price_ts": 1797426877,
    "insider": [
     {
      "date": "2026-11-17",
@@ -675,7 +675,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426875,
+   "price_ts": 1797426878,
    "insider": [
     {
      "date": "2026-12-01",
@@ -934,7 +934,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426875,
+   "price_ts": 1797426878,
    "insider": [
     {
      "date": "2026-11-27",
@@ -1193,7 +1193,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426875,
+   "price_ts": 1797426878,
    "insider": [
     {
      "date": "2026-12-09",
@@ -1452,7 +1452,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426876,
+   "price_ts": 1797426879,
    "insider": [
     {
      "date": "2026-11-18",
@@ -1711,7 +1711,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426876,
+   "price_ts": 1797426879,
    "insider": [
     {
      "date": "2026-12-11",
@@ -1970,7 +1970,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426876,
+   "price_ts": 1797426879,
    "insider": [
     {
      "date": "2026-12-02",
@@ -2138,7 +2138,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426877,
+   "price_ts": 1797426880,
    "insider": [
     {
      "date": "2026-12-11",
@@ -2384,7 +2384,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426878,
+   "price_ts": 1797426881,
    "insider": [
     {
      "date": "2026-12-11",
@@ -2633,266 +2633,6 @@
    }
   },
   {
-   "t": "FTS",
-   "dt": "2026-12-11 05:55",
-   "p0": 59.14,
-   "isin": "",
-   "name": "Fortis Inc.",
-   "price": 58.84,
-   "price_prev": 59.08,
-   "pct": -0.406,
-   "currency": "USD",
-   "live": false,
-   "price_source": "US",
-   "price_ts": 1797426878,
-   "insider": [
-    {
-     "date": "2026-12-01",
-     "name": "Amaimo (Stephanie Ann)",
-     "type": "BUY",
-     "shares": 47,
-     "value": 2768.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-12-01",
-     "name": "Avery (Julie Madge)",
-     "type": "BUY",
-     "shares": 52,
-     "value": 3063.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-12-01",
-     "name": "Finlay (Tanya Nicole)",
-     "type": "BUY",
-     "shares": 63,
-     "value": 3711.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-12-01",
-     "name": "Finlay (Tanya Nicole)",
-     "type": "BUY",
-     "shares": 6,
-     "value": 346.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-12-01",
-     "name": "Glitch (Keri Linda)",
-     "type": "BUY",
-     "shares": 11,
-     "value": 654.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-12-01",
-     "name": "Hutchens (David Gerard)",
-     "type": "BUY",
-     "shares": 4,
-     "value": 235.0,
-     "signal_strength": "stark"
-    }
-   ],
-   "earnings_history": [
-    {
-     "ts": 1793703600,
-     "date": "2026-11-03",
-     "eps_estimate": 0.63,
-     "eps_actual": 0.66,
-     "beat": true
-    },
-    {
-     "ts": 1785492000,
-     "date": "2026-07-31",
-     "eps_estimate": 0.54,
-     "eps_actual": 0.56,
-     "beat": true
-    },
-    {
-     "ts": 1778061600,
-     "date": "2026-05-06",
-     "eps_estimate": 0.73,
-     "eps_actual": 0.73,
-     "beat": true
-    },
-    {
-     "ts": 1770894000,
-     "date": "2026-02-12",
-     "eps_estimate": 0.62,
-     "eps_actual": 0.66,
-     "beat": true
-    },
-    {
-     "ts": 1762254000,
-     "date": "2025-11-04",
-     "eps_estimate": 0.61,
-     "eps_actual": 0.62,
-     "beat": true
-    },
-    {
-     "ts": 1754042400,
-     "date": "2025-08-01",
-     "eps_estimate": 0.51,
-     "eps_actual": 0.55,
-     "beat": true
-    },
-    {
-     "ts": 1746612000,
-     "date": "2025-05-07",
-     "eps_estimate": 0.7,
-     "eps_actual": 0.73,
-     "beat": true
-    },
-    {
-     "ts": 1739530800,
-     "date": "2025-02-14",
-     "eps_estimate": 0.57,
-     "eps_actual": 0.58,
-     "beat": true
-    },
-    {
-     "ts": 1730804400,
-     "date": "2024-11-05",
-     "eps_estimate": 0.59,
-     "eps_actual": 0.61,
-     "beat": true
-    },
-    {
-     "ts": 1722420000,
-     "date": "2024-07-31",
-     "eps_estimate": 0.47,
-     "eps_actual": 0.48,
-     "beat": true
-    },
-    {
-     "ts": 1714557600,
-     "date": "2024-05-01",
-     "eps_estimate": 0.65,
-     "eps_actual": 0.68,
-     "beat": true
-    },
-    {
-     "ts": 1707476400,
-     "date": "2024-02-09",
-     "eps_estimate": 0.52,
-     "eps_actual": 0.53,
-     "beat": true
-    },
-    {
-     "ts": 1698400800,
-     "date": "2023-10-27",
-     "eps_estimate": 0.6,
-     "eps_actual": 0.61,
-     "beat": true
-    },
-    {
-     "ts": 1690970400,
-     "date": "2023-08-02",
-     "eps_estimate": 0.46,
-     "eps_actual": 0.47,
-     "beat": true
-    },
-    {
-     "ts": 1683108000,
-     "date": "2023-05-03",
-     "eps_estimate": 0.61,
-     "eps_actual": 0.67,
-     "beat": true
-    },
-    {
-     "ts": 1676026800,
-     "date": "2023-02-10",
-     "eps_estimate": 0.52,
-     "eps_actual": 0.54,
-     "beat": true
-    },
-    {
-     "ts": 1666951200,
-     "date": "2022-10-28",
-     "eps_estimate": 0.5,
-     "eps_actual": 0.52,
-     "beat": true
-    },
-    {
-     "ts": 1659002400,
-     "date": "2022-07-28",
-     "eps_estimate": 0.46,
-     "eps_actual": 0.44,
-     "beat": false
-    },
-    {
-     "ts": 1651658400,
-     "date": "2022-05-04",
-     "eps_estimate": 0.61,
-     "eps_actual": 0.61,
-     "beat": true
-    },
-    {
-     "ts": 1644577200,
-     "date": "2022-02-11",
-     "eps_estimate": 0.56,
-     "eps_actual": 0.5,
-     "beat": false
-    },
-    {
-     "ts": 1635501600,
-     "date": "2021-10-29",
-     "eps_estimate": 0.52,
-     "eps_actual": 0.52,
-     "beat": true
-    },
-    {
-     "ts": 1627552800,
-     "date": "2021-07-29",
-     "eps_estimate": 0.47,
-     "eps_actual": 0.44,
-     "beat": false
-    },
-    {
-     "ts": 1620208800,
-     "date": "2021-05-05",
-     "eps_estimate": 0.65,
-     "eps_actual": 0.62,
-     "beat": false
-    },
-    {
-     "ts": 1613127600,
-     "date": "2021-02-12",
-     "eps_estimate": 0.52,
-     "eps_actual": 0.54,
-     "beat": true
-    }
-   ],
-   "next_earnings_date": "2027-02-11",
-   "next_dividend_date": null,
-   "chart_daily": [],
-   "chart_weekly": [],
-   "fundamentals": {
-    "sector": "Utilities",
-    "industry": "Utilities - Regulated Electric",
-    "marketCap": 30690099200,
-    "trailingPE": 23.517786,
-    "forwardPE": 21.49846,
-    "pegRatio": 3.96,
-    "trailingEps": 2.53,
-    "forwardEps": 2.76764,
-    "revenueGrowth": 0.06,
-    "earningsGrowth": 0.136,
-    "profitMargins": 0.15006,
-    "grossMargins": 0.45521998,
-    "returnOnEquity": 0.07554,
-    "fiftyTwoWeekHigh": null,
-    "fiftyTwoWeekLow": null,
-    "targetMeanPrice": null,
-    "heldPercentInstitutions": null,
-    "shortPercentOfFloat": null,
-    "beta": null,
-    "dividendYield": null
-   }
-  },
-  {
    "t": "EMA",
    "dt": "2026-12-11 05:56",
    "p0": 51.86,
@@ -2904,7 +2644,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426879,
+   "price_ts": 1797426882,
    "insider": [
     {
      "date": "2026-12-04",
