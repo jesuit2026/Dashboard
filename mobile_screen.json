@@ -3,7 +3,7 @@
  "computed_at": 1797397036,
  "computed_iso": "2026-12-16T05:57:16",
  "universe_size": 86,
- "fx": 1.07434,
+ "fx": 1.07411,
  "note": "Auswahl + Live-Preise vom PC. App zeigt nur noch an.",
  "views": {
   "buyable": [
@@ -63533,5 +63533,5 @@
   "sector_2": "#2 Technology",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1797402178
+ "prices_updated_at": 1797402422
 }
