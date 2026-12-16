@@ -1,7 +1,7 @@
 {
  "schema": 3,
- "updated_at": 1797426883,
- "updated_iso": "2026-12-16T14:14:43",
+ "updated_at": 1797427973,
+ "updated_iso": "2026-12-16T14:32:53",
  "fx": 1.12,
  "watchlist": [
   {
@@ -15,7 +15,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426877,
+   "price_ts": 1797427967,
    "insider": [
     {
      "date": "2026-09-18",
@@ -234,7 +234,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426877,
+   "price_ts": 1797427967,
    "insider": [
     {
      "date": "2026-11-19",
@@ -410,13 +410,13 @@
    "dt": "2026-05-21 19:10",
    "isin": "US86800U3023",
    "name": "Super Micro Computer, Inc.",
-   "price": 20.26,
+   "price": 20.32,
    "price_prev": 19.59,
-   "pct": 3.42,
+   "pct": 3.726,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426877,
+   "price_ts": 1797427967,
    "insider": [
     {
      "date": "2026-11-17",
@@ -669,13 +669,13 @@
    "dt": "2026-08-27 09:46",
    "isin": "",
    "name": "Palantir Technologies Inc.",
-   "price": 177.64,
-   "price_prev": 175.89,
-   "pct": 0.995,
+   "price": 178.86,
+   "price_prev": 177.96,
+   "pct": 0.506,
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426878,
+   "price_ts": 1797427968,
    "insider": [
     {
      "date": "2026-12-01",
@@ -934,57 +934,8 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426878,
-   "insider": [
-    {
-     "date": "2026-11-27",
-     "name": "Suncor Energy, Inc.",
-     "type": "BUY",
-     "shares": 402916,
-     "value": 26321696.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-11-27",
-     "name": "Suncor Energy, Inc.",
-     "type": "OTHER",
-     "shares": 402916,
-     "value": 0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-26",
-     "name": "Suncor Energy, Inc.",
-     "type": "BUY",
-     "shares": 400512,
-     "value": 26322449.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-11-26",
-     "name": "Suncor Energy, Inc.",
-     "type": "OTHER",
-     "shares": 400512,
-     "value": 0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-25",
-     "name": "Suncor Energy, Inc.",
-     "type": "BUY",
-     "shares": 409191,
-     "value": 26257786.0,
-     "signal_strength": "mittel"
-    },
-    {
-     "date": "2026-11-25",
-     "name": "Suncor Energy, Inc.",
-     "type": "OTHER",
-     "shares": 409191,
-     "value": 0,
-     "signal_strength": "normal"
-    }
-   ],
+   "price_ts": 1797427968,
+   "insider": [],
    "earnings_history": [
     {
      "ts": 1793743200,
@@ -1193,7 +1144,7 @@
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426878,
+   "price_ts": 1797427968,
    "insider": [
     {
      "date": "2026-12-09",
@@ -1452,7 +1403,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426879,
+   "price_ts": 1797427969,
    "insider": [
     {
      "date": "2026-11-18",
@@ -1705,13 +1656,13 @@
    "dt": "2026-10-27 18:59",
    "isin": "US0404132054",
    "name": "Arista Networks, Inc.",
-   "price": 184.06,
+   "price": 183.1,
    "price_prev": 176.9,
-   "pct": 4.047,
+   "pct": 3.505,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426879,
+   "price_ts": 1797427969,
    "insider": [
     {
      "date": "2026-12-11",
@@ -1964,13 +1915,13 @@
    "dt": "2026-10-27 18:59",
    "isin": "US04626A1034",
    "name": "Astera Labs, Inc.",
-   "price": 184.0,
+   "price": 184.5,
    "price_prev": 174.5,
-   "pct": 5.444,
+   "pct": 5.731,
    "currency": "EUR",
    "live": true,
    "price_source": "TG",
-   "price_ts": 1797426879,
+   "price_ts": 1797427969,
    "insider": [
     {
      "date": "2026-12-02",
@@ -2138,7 +2089,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426880,
+   "price_ts": 1797427969,
    "insider": [
     {
      "date": "2026-12-11",
@@ -2384,7 +2335,7 @@
    "currency": "USD",
    "live": false,
    "price_source": "US",
-   "price_ts": 1797426881,
+   "price_ts": 1797427970,
    "insider": [
     {
      "date": "2026-12-11",
@@ -2633,256 +2584,207 @@
    }
   },
   {
-   "t": "EMA",
-   "dt": "2026-12-11 05:56",
-   "p0": 51.86,
-   "isin": "",
-   "name": "Emera Inc",
-   "price": 51.71,
-   "price_prev": 52.06,
-   "pct": -0.672,
-   "currency": "USD",
-   "live": false,
-   "price_source": "US",
-   "price_ts": 1797426882,
-   "insider": [
-    {
-     "date": "2026-12-04",
-     "name": "Balfour (Scott Carlyle)",
-     "type": "OTHER",
-     "shares": 10000,
-     "value": 526910.0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-12-04",
-     "name": "Balfour (Scott Carlyle)",
-     "type": "SELL",
-     "shares": 10000,
-     "value": 526910.0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-12-01",
-     "name": "Green, Jared Blake",
-     "type": "OTHER",
-     "shares": 6797,
-     "value": 350351.0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-20",
-     "name": "Balfour (Scott Carlyle)",
-     "type": "OTHER",
-     "shares": 7500,
-     "value": 391740.0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-20",
-     "name": "Balfour (Scott Carlyle)",
-     "type": "SELL",
-     "shares": 7500,
-     "value": 391740.0,
-     "signal_strength": "normal"
-    },
-    {
-     "date": "2026-11-17",
-     "name": "Green, Jared Blake",
-     "type": "BUY",
-     "shares": 3500,
-     "value": 180936.0,
-     "signal_strength": "mittel"
-    }
-   ],
+   "t": "ASML",
+   "dt": "2026-12-16 14:32",
+   "p0": 1324.8347,
+   "isin": "NL0010273215",
+   "name": "Asml Holding Nv",
+   "price": 1237.4,
+   "price_prev": 1184.0,
+   "pct": 4.51,
+   "currency": "EUR",
+   "live": true,
+   "price_source": "TG",
+   "price_ts": 1797427970,
+   "insider": [],
    "earnings_history": [
     {
-     "ts": 1793962800,
-     "date": "2026-11-06",
-     "eps_estimate": 0.63,
-     "eps_actual": 0.61,
+     "ts": 1791954000,
+     "date": "2026-10-14",
+     "eps_estimate": 10.76,
+     "eps_actual": 11.82,
+     "beat": true
+    },
+    {
+     "ts": 1783987200,
+     "date": "2026-07-13",
+     "eps_estimate": 6.9,
+     "eps_actual": 7.58,
+     "beat": true
+    },
+    {
+     "ts": 1776211200,
+     "date": "2026-04-14",
+     "eps_estimate": 6.62,
+     "eps_actual": 7.15,
+     "beat": true
+    },
+    {
+     "ts": 1769558400,
+     "date": "2026-01-27",
+     "eps_estimate": 7.55,
+     "eps_actual": 7.34,
      "beat": false
     },
     {
-     "ts": 1786060800,
-     "date": "2026-08-06",
-     "eps_estimate": 0.5,
-     "eps_actual": 0.5,
+     "ts": 1760504400,
+     "date": "2025-10-15",
+     "eps_estimate": 5.37,
+     "eps_actual": 5.49,
      "beat": true
     },
     {
-     "ts": 1778259600,
-     "date": "2026-05-08",
-     "eps_estimate": 0.88,
-     "eps_actual": 1.0,
+     "ts": 1752642000,
+     "date": "2025-07-16",
+     "eps_estimate": 5.25,
+     "eps_actual": 5.9,
      "beat": true
     },
     {
-     "ts": 1771844400,
-     "date": "2026-02-23",
-     "eps_estimate": 0.42,
-     "eps_actual": 0.4,
-     "beat": false
-    },
-    {
-     "ts": 1762538400,
-     "date": "2025-11-07",
-     "eps_estimate": 0.61,
-     "eps_actual": 0.63,
+     "ts": 1744779600,
+     "date": "2025-04-16",
+     "eps_estimate": 5.79,
+     "eps_actual": 6.0,
      "beat": true
     },
     {
-     "ts": 1754650800,
-     "date": "2025-08-08",
-     "eps_estimate": 0.47,
-     "eps_actual": 0.57,
+     "ts": 1738148400,
+     "date": "2025-01-29",
+     "eps_estimate": 6.73,
+     "eps_actual": 6.84,
      "beat": true
     },
     {
-     "ts": 1746662400,
-     "date": "2025-05-07",
-     "eps_estimate": 0.73,
-     "eps_actual": 0.92,
+     "ts": 1729004400,
+     "date": "2024-10-15",
+     "eps_estimate": 4.86,
+     "eps_actual": 5.28,
      "beat": true
     },
     {
-     "ts": 1740135600,
-     "date": "2025-02-21",
-     "eps_estimate": 0.54,
-     "eps_actual": 0.59,
+     "ts": 1721192400,
+     "date": "2024-07-17",
+     "eps_estimate": 3.69,
+     "eps_actual": 4.01,
      "beat": true
     },
     {
-     "ts": 1731099600,
-     "date": "2024-11-08",
-     "eps_estimate": 0.56,
-     "eps_actual": 0.58,
+     "ts": 1713330000,
+     "date": "2024-04-17",
+     "eps_estimate": 2.79,
+     "eps_actual": 3.11,
      "beat": true
     },
     {
-     "ts": 1723208400,
-     "date": "2024-08-09",
-     "eps_estimate": 0.42,
-     "eps_actual": 0.39,
-     "beat": false
-    },
-    {
-     "ts": 1715598000,
-     "date": "2024-05-13",
-     "eps_estimate": 0.61,
-     "eps_actual": 0.56,
-     "beat": false
-    },
-    {
-     "ts": 1708952400,
-     "date": "2024-02-26",
-     "eps_estimate": 0.52,
-     "eps_actual": 0.47,
-     "beat": false
-    },
-    {
-     "ts": 1699632000,
-     "date": "2023-11-10",
-     "eps_estimate": 0.53,
-     "eps_actual": 0.54,
+     "ts": 1706076000,
+     "date": "2024-01-24",
+     "eps_estimate": 4.78,
+     "eps_actual": 5.2,
      "beat": true
     },
     {
-     "ts": 1691744400,
-     "date": "2023-08-11",
-     "eps_estimate": 0.47,
-     "eps_actual": 0.45,
-     "beat": false
-    },
-    {
-     "ts": 1683892800,
-     "date": "2023-05-12",
-     "eps_estimate": 0.7,
-     "eps_actual": 0.73,
+     "ts": 1697605200,
+     "date": "2023-10-18",
+     "eps_estimate": 4.63,
+     "eps_actual": 4.81,
      "beat": true
     },
     {
-     "ts": 1677150000,
-     "date": "2023-02-23",
-     "eps_estimate": 0.52,
-     "eps_actual": 0.69,
+     "ts": 1689742800,
+     "date": "2023-07-19",
+     "eps_estimate": 4.61,
+     "eps_actual": 4.93,
      "beat": true
     },
     {
-     "ts": 1668164400,
-     "date": "2022-11-11",
-     "eps_estimate": 0.54,
-     "eps_actual": 0.57,
+     "ts": 1681880400,
+     "date": "2023-04-19",
+     "eps_estimate": 4.16,
+     "eps_actual": 4.95,
      "beat": true
     },
     {
-     "ts": 1660125600,
-     "date": "2022-08-10",
-     "eps_estimate": 0.46,
-     "eps_actual": 0.46,
+     "ts": 1674626400,
+     "date": "2023-01-25",
+     "eps_estimate": 4.33,
+     "eps_actual": 4.6,
      "beat": true
     },
     {
-     "ts": 1652436000,
-     "date": "2022-05-13",
-     "eps_estimate": 0.73,
-     "eps_actual": 0.71,
-     "beat": false
-    },
-    {
-     "ts": 1644836400,
-     "date": "2022-02-14",
-     "eps_estimate": 0.51,
-     "eps_actual": 0.5,
-     "beat": false
-    },
-    {
-     "ts": 1636542000,
-     "date": "2021-11-10",
-     "eps_estimate": 0.53,
-     "eps_actual": 0.55,
+     "ts": 1666155600,
+     "date": "2022-10-19",
+     "eps_estimate": 3.46,
+     "eps_actual": 4.29,
      "beat": true
     },
     {
-     "ts": 1628676000,
-     "date": "2021-08-11",
-     "eps_estimate": 0.43,
-     "eps_actual": 0.43,
+     "ts": 1658293200,
+     "date": "2022-07-20",
+     "eps_estimate": 3.52,
+     "eps_actual": 3.54,
      "beat": true
     },
     {
-     "ts": 1620813600,
-     "date": "2021-05-12",
-     "eps_estimate": 0.74,
-     "eps_actual": 0.79,
+     "ts": 1650441600,
+     "date": "2022-04-20",
+     "eps_estimate": 1.68,
+     "eps_actual": 1.73,
      "beat": true
     },
     {
-     "ts": 1613487600,
-     "date": "2021-02-16",
-     "eps_estimate": 0.47,
-     "eps_actual": 0.59,
+     "ts": 1642572000,
+     "date": "2022-01-19",
+     "eps_estimate": 3.76,
+     "eps_actual": 3.93,
+     "beat": true
+    },
+    {
+     "ts": 1634724000,
+     "date": "2021-10-20",
+     "eps_estimate": 4.01,
+     "eps_actual": 4.26,
+     "beat": true
+    },
+    {
+     "ts": 1626843600,
+     "date": "2021-07-21",
+     "eps_estimate": 2.52,
+     "eps_actual": 2.52,
+     "beat": true
+    },
+    {
+     "ts": 1618999200,
+     "date": "2021-04-21",
+     "eps_estimate": 2.61,
+     "eps_actual": 3.2,
+     "beat": true
+    },
+    {
+     "ts": 1611122400,
+     "date": "2021-01-20",
+     "eps_estimate": 2.46,
+     "eps_actual": 3.23,
      "beat": true
     }
    ],
-   "next_earnings_date": "2027-02-24",
+   "next_earnings_date": "2027-01-27",
    "next_dividend_date": null,
    "chart_daily": [],
    "chart_weekly": [],
    "fundamentals": {
-    "sector": "Utilities",
-    "industry": "Utilities - Regulated Electric",
-    "marketCap": 16016185344,
-    "trailingPE": 23.613636,
-    "forwardPE": 20.195934,
-    "pegRatio": 2.24,
-    "trailingEps": 2.2,
-    "forwardEps": 2.5723,
-    "revenueGrowth": -0.058,
-    "earningsGrowth": -0.224,
-    "profitMargins": 0.113000005,
-    "grossMargins": 0.43543997,
-    "returnOnEquity": 0.07154,
+    "sector": "Technology",
+    "industry": "Semiconductor Equipment & Materials",
+    "marketCap": 576261193728,
+    "trailingPE": 36.790356,
+    "forwardPE": 23.583231,
+    "pegRatio": 0.79,
+    "trailingEps": 40.64,
+    "forwardEps": 63.39929,
+    "revenueGrowth": 0.552,
+    "earningsGrowth": 1.359,
+    "profitMargins": 0.34135,
+    "grossMargins": 0.54337,
+    "returnOnEquity": 0.65636003,
     "fiftyTwoWeekHigh": null,
     "fiftyTwoWeekLow": null,
     "targetMeanPrice": null,
