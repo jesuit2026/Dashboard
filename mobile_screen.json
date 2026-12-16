@@ -62,8 +62,8 @@
     },
     "pct_from_high": -5.7,
     "isin": "US7332451043",
-    "price": 21.29,
-    "pct": 0.519,
+    "price": 21.295,
+    "pct": 0.543,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -226,8 +226,8 @@
     },
     "pct_from_high": -6.9,
     "isin": "US24661P8077",
-    "price": 19.5625,
-    "pct": 0.527,
+    "price": 19.5675,
+    "pct": 0.552,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -482,8 +482,8 @@
     },
     "pct_from_high": -5.7,
     "isin": "US7332451043",
-    "price": 21.29,
-    "pct": 0.519,
+    "price": 21.295,
+    "pct": 0.543,
     "currency": "EUR",
     "live": true,
     "price_source": "TG",
@@ -660,5 +660,5 @@
   "sector_2": "#2 Technology",
   "sector_3": "#3 Insurance"
  },
- "prices_updated_at": 1797428141
+ "prices_updated_at": 1797428440
 }
