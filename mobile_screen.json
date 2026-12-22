@@ -33,7 +33,7 @@
     "price": 19.83,
     "pct": 1.251,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -3268,7 +3268,7 @@
     "price": 19.83,
     "pct": 1.251,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -6498,10 +6498,10 @@
     },
     "pct_from_high": -0.8,
     "isin": "IL0065100930",
-    "price": 30.55,
-    "pct": -0.812,
+    "price": 31.3,
+    "pct": 1.131,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -9731,8 +9731,8 @@
     },
     "pct_from_high": -2.9,
     "isin": "",
-    "price": 447.9,
-    "pct": -0.004,
+    "price": 449.24,
+    "pct": 0.331,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -12964,11 +12964,11 @@
     },
     "pct_from_high": -4.2,
     "isin": "US75886F1075",
-    "price": 964.0,
-    "pct": -0.197,
-    "currency": "EUR",
+    "price": 1032.46,
+    "pct": 0.252,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -16199,8 +16199,8 @@
     },
     "pct_from_high": -12.0,
     "isin": "",
-    "price": 299.015,
-    "pct": -0.295,
+    "price": 292.08,
+    "pct": -2.324,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -19435,7 +19435,7 @@
     "price": 12.9,
     "pct": -0.769,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -22668,7 +22668,7 @@
     "price": 188.5,
     "pct": 0.748,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -25898,11 +25898,11 @@
     },
     "pct_from_high": -7.3,
     "isin": "US74874Q1004",
-    "price": 19.95,
-    "pct": -0.25,
-    "currency": "EUR",
+    "price": 21.29,
+    "pct": -0.514,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -29134,7 +29134,7 @@
     "price": 18.75,
     "pct": -0.266,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -31999,10 +31999,10 @@
     },
     "pct_from_high": -4.4,
     "isin": "US7332451043",
-    "price": 22.38,
-    "pct": -0.045,
+    "price": 21.7,
+    "pct": -1.899,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -38465,10 +38465,10 @@
     },
     "pct_from_high": -3.1,
     "isin": "US98956A1051",
-    "price": 36.9,
-    "pct": 0.958,
+    "price": 35.5,
+    "pct": -2.204,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -41701,7 +41701,7 @@
     "price": 42.2,
     "pct": 1.883,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -44931,8 +44931,8 @@
     },
     "pct_from_high": -16.0,
     "isin": "",
-    "price": 256.14,
-    "pct": 0.392,
+    "price": 253.46,
+    "pct": -1.039,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -48164,11 +48164,11 @@
     },
     "pct_from_high": -19.3,
     "isin": "US74624M1027",
-    "price": 126.1,
-    "pct": 0.558,
-    "currency": "EUR",
+    "price": 136.57,
+    "pct": -0.437,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -51397,11 +51397,11 @@
     },
     "pct_from_high": -20.8,
     "isin": "US64110D1046",
-    "price": 187.78,
-    "pct": 1.077,
-    "currency": "EUR",
+    "price": 200.26,
+    "pct": 0.938,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -54630,10 +54630,10 @@
     },
     "pct_from_high": -7.9,
     "isin": "CA82509L1076",
-    "price": 157.0,
-    "pct": 1.03,
+    "price": 164.52,
+    "pct": 1.355,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -57863,8 +57863,8 @@
     },
     "pct_from_high": -8.5,
     "isin": "",
-    "price": 207.04,
-    "pct": 1.361,
+    "price": 205.56,
+    "pct": -0.715,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -61096,11 +61096,11 @@
     },
     "pct_from_high": -5.5,
     "isin": "US79589L1061",
-    "price": 41.4,
-    "pct": 1.471,
-    "currency": "EUR",
+    "price": 43.24,
+    "pct": 0.934,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -64331,11 +64331,11 @@
     },
     "pct_from_high": -1.9,
     "isin": "US14167L1035",
-    "price": 82.5,
-    "pct": -0.602,
-    "currency": "EUR",
+    "price": 86.065,
+    "pct": -7.342,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -67564,8 +67564,8 @@
     },
     "pct_from_high": -0.8,
     "isin": "",
-    "price": 18.0,
-    "pct": 0.446,
+    "price": 18.37,
+    "pct": 1.886,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -70797,8 +70797,8 @@
     },
     "pct_from_high": -3.3,
     "isin": "",
-    "price": 61.59,
-    "pct": -2.3,
+    "price": 61.99,
+    "pct": 0.649,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -74030,8 +74030,8 @@
     },
     "pct_from_high": -2.9,
     "isin": "",
-    "price": 447.9,
-    "pct": -0.004,
+    "price": 449.24,
+    "pct": 0.331,
     "currency": "USD",
     "live": false,
     "price_source": "US",
@@ -77263,11 +77263,11 @@
     },
     "pct_from_high": -4.2,
     "isin": "US75886F1075",
-    "price": 964.0,
-    "pct": -0.197,
-    "currency": "EUR",
+    "price": 1032.46,
+    "pct": 0.252,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -80496,10 +80496,10 @@
     },
     "pct_from_high": -5.1,
     "isin": "US74366E1029",
-    "price": 138.5,
-    "pct": -0.36,
+    "price": 137.5,
+    "pct": -0.362,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -83732,7 +83732,7 @@
     "price": 1067.0,
     "pct": 0.708,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -86964,10 +86964,10 @@
     },
     "pct_from_high": -11.5,
     "isin": "US70451A1043",
-    "price": 14.08,
-    "pct": 0.571,
+    "price": 14.0,
+    "pct": -9.561,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -90197,10 +90197,10 @@
     },
     "pct_from_high": -21.4,
     "isin": "US78435P1057",
-    "price": 150.05,
-    "pct": -0.398,
+    "price": 137.4,
+    "pct": -2.206,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -93430,11 +93430,11 @@
     },
     "pct_from_high": -6.3,
     "isin": "US6311031081",
-    "price": 105.4,
-    "pct": 0.0,
-    "currency": "EUR",
+    "price": 113.78,
+    "pct": 1.345,
+    "currency": "USD",
     "live": false,
-    "price_source": "TG",
+    "price_source": "US",
     "chart_daily": [
      {
       "t": 1747368000,
@@ -96665,10 +96665,10 @@
     },
     "pct_from_high": -6.6,
     "isin": "US8313491057",
-    "price": 25.0,
-    "pct": -0.794,
+    "price": 24.8,
+    "pct": 2.479,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -99722,10 +99722,10 @@
     },
     "pct_from_high": -3.8,
     "isin": "US69753M1053",
-    "price": 158.3,
-    "pct": -0.063,
+    "price": 160.9,
+    "pct": 0.657,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -102958,7 +102958,7 @@
     "price": 18.75,
     "pct": -0.266,
     "currency": "EUR",
-    "live": false,
+    "live": true,
     "price_source": "TG",
     "chart_daily": [
      {
@@ -105805,5 +105805,5 @@
   "sector_3": "#3 Financial Services",
   "sector_4": "#4 Insurance"
  },
- "prices_updated_at": 1797918924
+ "prices_updated_at": 1797975434
 }
